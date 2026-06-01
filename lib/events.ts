@@ -3,13 +3,13 @@ import { UFCEvent } from '@/types'
 export const UFC_EVENTS: UFCEvent[] = [
   {
     id: 'ufc-311',
-    name: 'UFC 311: Makhachev vs Tsarukyan 2',
+    name: 'UFC Freedom 250 : Ilia vs Justin',
     type: 'ppv',
-    date: '2026-01-18T22:00:00-08:00',
+    date: '2026-06-14T22:00:00-08:00',
     venue: 'Kia Forum',
     location: 'Los Angeles, CA',
     fights: [
-      { id: 'ufc311-1', f1: 'Islam Makhachev', f2: 'Arman Tsarukyan', tag: 'Main Event', titleFight: true, weightClass: 'Lightweight' },
+      { id: 'ufc311-1', f1: 'Ilia Topuria', f2: 'Justin Gathje', tag: 'Main Event', titleFight: true, weightClass: 'Lightweight' },
       { id: 'ufc311-2', f1: 'Merab Dvalishvili', f2: 'Umar Nurmagomedov', tag: 'Co-Main', titleFight: true, weightClass: 'Bantamweight' },
       { id: 'ufc311-3', f1: 'Renato Moicano', f2: 'Beneil Dariush', tag: 'Main Card', titleFight: false, weightClass: 'Lightweight' },
       { id: 'ufc311-4', f1: 'Jiří Procházka', f2: 'Aleksandar Rakić', tag: 'Main Card', titleFight: false, weightClass: 'Light Heavyweight' },
