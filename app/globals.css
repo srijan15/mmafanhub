@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --red: #E8001D;
+  --red-dark: #A30015;
+  --red-muted: rgba(232, 0, 29, 0.15);
+  --gold: #C9A84C;
+  --gold-light: #F0C967;
+  --blue: #1A6CF5;
+  --blue-light: #4D8FF7;
+  --green: #00C853;
+  --amber: #FF8F00;
+}
+
+* { box-sizing: border-box; }
+body { background: #080808; color: #F2F2F2; font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #262626; border-radius: 2px; }
+::selection { background: rgba(232,0,29,0.2); color: #E8001D; }
+
+.font-bebas { font-family: 'Bebas Neue', sans-serif; letter-spacing: 2px; }
+.font-mono { font-family: 'JetBrains Mono', monospace; }
